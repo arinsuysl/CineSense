@@ -44,6 +44,13 @@ await check('all TMDB paths are guarded server-side', () => {
   assert.ok(tmdbTest.includes("isProviderAllowed(admin, data.user.id, 'tmdb')"));
 });
 
+await check('external providers stay disabled without explicit server flags', () => {
+  assert.match(recommendations, /Deno\.env\.get\('TMDB_ENABLED'\)\?\.toLowerCase\(\) === 'true'/);
+  assert.match(movieSearch, /deno\?\.env\.get\('TMDB_ENABLED'\)\?\.toLowerCase\(\) !== 'true'/);
+  assert.match(catalogAdmin, /deno\.env\.get\('CATALOG_ADMIN_ENABLED'\)\?\.toLowerCase\(\) === 'true'/);
+  assert.match(tmdbTest, /env\.get\('TMDB_ENABLED'\)\?\.toLowerCase\(\) === 'true'/);
+});
+
 await check('migration is private, service-role-only and fail-closed', () => {
   assert.match(migration, /references auth\.users\(id\) on delete cascade/);
   assert.match(migration, /enable row level security/);
