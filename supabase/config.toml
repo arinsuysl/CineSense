@@ -1,0 +1,5 @@
+[functions.recommendations]
+verify_jwt = true
+
+[functions.movie-search]
+verify_jwt = true

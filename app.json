@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "CineSense",
+    "slug": "cinesense-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-image"
+    ]
+  }
+}

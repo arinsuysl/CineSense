@@ -1,0 +1,4 @@
+export const colors = { background: '#101018', surface: '#1C1C28', primary: '#7545CA', accent: '#BC9CFF', violet: '#9B6BFF', gold: '#EFC468', textPrimary: '#F5F5FA', textSecondary: '#9999AF', border: '#353140', danger: '#E68A9A', navigationInactive: '#858598' } as const;
+export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
+export const typography = { title: { fontSize: 30, lineHeight: 36, fontWeight: '800' as const }, headline: { fontSize: 22, lineHeight: 28, fontWeight: '700' as const }, body: { fontSize: 15, lineHeight: 22, fontWeight: '400' as const }, label: { fontSize: 13, lineHeight: 18, fontWeight: '700' as const }, caption: { fontSize: 13, lineHeight: 18, fontWeight: '500' as const } } as const;
+export const borderRadius = { sm: 8, md: 12, lg: 16, pill: 999 } as const;
